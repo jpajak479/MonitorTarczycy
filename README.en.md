@@ -3,7 +3,7 @@
 # Monitor tarczycy (Thyroid Monitor)
 
 A personal Android app for tracking the daily dose of levothyroxine (thyroid medication, dosed in µg). One tap on the home
-screen widget records that the pill has been taken. No account, no internet, data stays on the phone (SQLite).
+screen widget records that the pill has been taken. No account and no internet permission; entries are stored on the phone (SQLite). If Android system backup is enabled on the phone, it may include this data.
 
 - **Download (APK, Android 10+):** [monitor-tarczycy.apk](monitor-tarczycy.apk). You need to allow installation from unknown sources; this is a debug build, not published on Google Play.
 - **Presentation (in Polish):** [docs/prezentacja.pdf](docs/prezentacja.pdf)
@@ -26,7 +26,7 @@ screen widget records that the pill has been taken. No account, no internet, dat
 - The user interface is in Polish only.
 
 ## Design decisions
-- **No AndroidX or Compose**, plain `Activity` and views: the APK is about 2.4 MB, and the widget (`RemoteViews`) cannot use Compose anyway.
+- **No AndroidX or Compose**, plain `Activity` and views: the APK is about 2.7 MB, and the widget (`RemoteViews`) cannot use Compose anyway.
 - **One entry per day**; the drug and dose are stored with the entry, because the dose changes over time and the report must show the one from that day.
 - **Missed days are counted from the first entry** (or the setup day), so days before installation are not red.
 - **Exact alarm at midnight** (`USE_EXACT_ALARM`): the app is not on Google Play, and an inexact alarm could fire late, leaving yesterday's state on the widget at 3 a.m.

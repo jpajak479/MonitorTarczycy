@@ -3,7 +3,7 @@
 # Monitor tarczycy
 
 Prywatna aplikacja na Androida do monitorowania codziennego brania lewotyroksyny (lek na tarczycę, dawka w µg). Jedno stuknięcie
-w widżet na ekranie głównym zapisuje, że lek został wzięty. Bez konta, bez internetu, dane tylko na telefonie (SQLite).
+w widżet na ekranie głównym zapisuje, że lek został wzięty. Bez konta i bez uprawnień do internetu; wpisy są zapisane w telefonie (SQLite). Jeśli w telefonie włączona jest systemowa kopia zapasowa Androida, może ona objąć te dane.
 
 - **Pobierz na telefon (APK, Android 10+):** [monitor-tarczycy.apk](monitor-tarczycy.apk). Po pobraniu trzeba zezwolić na instalację z nieznanych źródeł; to wersja debug, bez Sklepu Play.
 - **Prezentacja:** [docs/prezentacja.pdf](docs/prezentacja.pdf)
@@ -26,7 +26,7 @@ w widżet na ekranie głównym zapisuje, że lek został wzięty. Bez konta, bez
 - Wyłącznie po polsku.
 
 ## Decyzje projektowe
-- **Bez AndroidX i Compose**, zwykłe `Activity` i widoki: APK ma ok. 2,4 MB, a widżet (`RemoteViews`) i tak nie korzysta z Compose.
+- **Bez AndroidX i Compose**, zwykłe `Activity` i widoki: APK ma ok. 2,7 MB, a widżet (`RemoteViews`) i tak nie korzysta z Compose.
 - **Jeden wpis na dzień**; lek i dawka zapisane przy wpisie, bo dawka zmienia się w czasie, a raport ma pokazywać tę z danego dnia.
 - **Braki liczone od pierwszego wpisu** (lub dnia konfiguracji), żeby dni sprzed instalacji nie były czerwone.
 - **Dokładny alarm o północy** (`USE_EXACT_ALARM`): aplikacja nie jest w Sklepie Play, a zwykły alarm mógłby się spóźnić i widżet
