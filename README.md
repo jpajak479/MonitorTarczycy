@@ -1,3 +1,5 @@
+**Polski** · [English](README.en.md)
+
 # Monitor tarczycy
 
 Prywatna aplikacja na Androida do monitorowania codziennego brania lewotyroksyny (lek na tarczycę, dawka w µg). Jedno stuknięcie
