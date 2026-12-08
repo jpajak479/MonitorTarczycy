@@ -1,0 +1,21 @@
+<resources>
+    <color name="background">#FBFDFA</color>
+    <color name="text_primary">#1A1C1A</color>
+    <color name="text_secondary">#555A55</color>
+    <color name="divider">#E2E4DE</color>
+    <color name="accent">#2E7D32</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="day_taken">#C8E6C9</color>
+    <color name="day_taken_text">#1B5E20</color>
+    <color name="day_missing">#F8CFCD</color>
+    <color name="day_missing_text">#8E1C1C</color>
+    <color name="day_missing_label">#8E1C1C</color>
+    <color name="widget_surface">#FBFDFA</color>
+    <color name="widget_text">#1A1C1A</color>
+    <color name="widget_ring_off">#66726B</color>
+    <color name="widget_ring_on">#2E7D32</color>
+    <color name="widget_icon_off">#66726B</color>
+    <color name="widget_icon_on">#2E7D32</color>
+    <color name="launcher_background">#E3DFB0</color>
+    <color name="accent_icon">#2E7D32</color>
+</resources>
