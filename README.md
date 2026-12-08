@@ -7,7 +7,7 @@ w widżet na ekranie głównym zapisuje, że lek został wzięty. Bez konta i be
 
 - **Pobierz na telefon (APK, Android 10+):** [monitor-tarczycy.apk](monitor-tarczycy.apk). Po pobraniu trzeba zezwolić na instalację z nieznanych źródeł; to wersja debug, bez Sklepu Play.
 - **Prezentacja:** [docs/prezentacja.pdf](docs/prezentacja.pdf)
-- **Poradnik (animacja 3D, ok. 1,5 min):** https://jpvibes.pl/monitortarczycy/ (ten sam jest w aplikacji, działa offline)
+- **[Poradnik (animacja 3D, ok. 1,5 min)](#poradnik)**: ten sam jest w aplikacji i działa offline
 - Projekt osobisty. Autor: Jan Pająk. Aplikacja nie jest wyrobem medycznym i nie udziela porad zdrowotnych.
 
 <p align="center">
@@ -15,6 +15,13 @@ w widżet na ekranie głównym zapisuje, że lek został wzięty. Bez konta i be
   <img src="docs/screeny/05_jasny.png" width="230" alt="Kalendarz, tryb jasny">
   <img src="docs/screeny/01_poradnik.png" width="230" alt="Poradnik w aplikacji">
 </p>
+
+## Poradnik
+<p align="center">
+  <img src="docs/poradnik.webp" width="720" alt="Animowany poradnik 3D: instalacja, widżet, kalendarz i raport PDF">
+</p>
+
+Nagranie poradnika wbudowanego w aplikację; godziny i dawki są przykładowe.
 
 ## Funkcje
 - **Widżet-pierścień 1×1**: pierwsze stuknięcie zapisuje lek (z godziną), kolejne otwiera kalendarz. Przez 10 s po wpisie
@@ -48,7 +55,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 - `app/src/main/java/pl/janek/monitorft4/`: `Store.kt` (SQLite, ustawienia), `DoseWidget.kt` (widżet), `MainActivity.kt` (kalendarz),
   `SetupActivity.kt` (konfiguracja), `Report.kt` (PDF), `TutorialActivity.kt` (poradnik w WebView).
 - `app/src/main/assets/poradnik/`: poradnik w Three.js pokazywany w aplikacji.
-- `docs/`: prezentacja i zrzuty ekranu.
+- `docs/`: prezentacja, zrzuty ekranu i nagranie poradnika.
 - `monitor-tarczycy.apk`: gotowa aplikacja do instalacji.
 
 ## Stan

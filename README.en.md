@@ -7,7 +7,7 @@ screen widget records that the pill has been taken. No account and no internet p
 
 - **Download (APK, Android 10+):** [monitor-tarczycy.apk](monitor-tarczycy.apk). You need to allow installation from unknown sources; this is a debug build, not published on Google Play.
 - **Presentation (in Polish):** [docs/prezentacja.pdf](docs/prezentacja.pdf)
-- **Tutorial (3D animation, about 1.5 min, in Polish):** https://jpvibes.pl/monitortarczycy/ (also built into the app, works offline)
+- **[Tutorial (3D animation, about 1.5 min, in Polish)](#tutorial)**: also built into the app, works offline
 - Author: Jan Pająk. The app is not a medical device and gives no health advice.
 
 <p align="center">
@@ -15,6 +15,13 @@ screen widget records that the pill has been taken. No account and no internet p
   <img src="docs/screeny/05_jasny.png" width="230" alt="Calendar, light mode">
   <img src="docs/screeny/01_poradnik.png" width="230" alt="In-app tutorial">
 </p>
+
+## Tutorial
+<p align="center">
+  <img src="docs/poradnik.webp" width="720" alt="Animated 3D tutorial: installation, widget, calendar and PDF report">
+</p>
+
+A recording of the tutorial built into the app (in Polish); times and doses are sample data.
 
 ## Features
 - **1×1 ring widget:** the first tap records the dose with the time, the next one opens the calendar. For 10 seconds after
@@ -46,7 +53,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 - `app/src/main/java/pl/janek/monitorft4/`: `Store.kt` (SQLite, settings), `DoseWidget.kt` (widget), `MainActivity.kt` (calendar),
   `SetupActivity.kt` (setup), `Report.kt` (PDF), `TutorialActivity.kt` (tutorial in a WebView).
 - `app/src/main/assets/poradnik/`: the Three.js tutorial shown in the app.
-- `docs/`: presentation and screenshots.
+- `docs/`: presentation, screenshots and the tutorial recording.
 - `monitor-tarczycy.apk`: the ready-to-install app.
 
 ## Status
