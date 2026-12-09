@@ -7,7 +7,7 @@ w widżet na ekranie głównym zapisuje, że lek został wzięty. Bez konta i be
 
 - **Pobierz na telefon (APK, Android 10+):** [monitor-tarczycy.apk](monitor-tarczycy.apk). Po pobraniu trzeba zezwolić na instalację z nieznanych źródeł; to wersja debug, bez Sklepu Play.
 - **Prezentacja:** [docs/prezentacja.pdf](docs/prezentacja.pdf)
-- **[Poradnik (animacja 3D, ok. 1,5 min)](#poradnik)**: ten sam jest w aplikacji i działa offline
+- **[Poradnik (animacja 3D, ok. 1,5 min)](#poradnik)**: ten sam jest w aplikacji i działa offline; [wersja interaktywna](https://jpajak479.pl/monitortarczycy/)
 - Projekt osobisty. Autor: Jan Pająk. Aplikacja nie jest wyrobem medycznym i nie udziela porad zdrowotnych.
 
 <p align="center">

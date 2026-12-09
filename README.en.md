@@ -7,7 +7,7 @@ screen widget records that the pill has been taken. No account and no internet p
 
 - **Download (APK, Android 10+):** [monitor-tarczycy.apk](monitor-tarczycy.apk). You need to allow installation from unknown sources; this is a debug build, not published on Google Play.
 - **Presentation (in Polish):** [docs/prezentacja.pdf](docs/prezentacja.pdf)
-- **[Tutorial (3D animation, about 1.5 min, in Polish)](#tutorial)**: also built into the app, works offline
+- **[Tutorial (3D animation, about 1.5 min, in Polish)](#tutorial)**: also built into the app, works offline; [interactive version](https://jpajak479.pl/monitortarczycy/)
 - Author: Jan Pająk. The app is not a medical device and gives no health advice.
 
 <p align="center">
